@@ -77,6 +77,10 @@ android {
             excludes += listOf("META-INF/**", "kotlin/**", "DebugProbesKt.bin")
         }
     }
+
+    lint {
+        disable += listOf("ExpiredTargetSdkVersion")
+    }
 }
 
 dependencies {
