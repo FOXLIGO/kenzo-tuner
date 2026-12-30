@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_oled">#FF000000</color>
+    <color name="card_bg">#FF14181A</color>
+    <color name="card_border">#FF242B2F</color>
+    <color name="chip_bg">#FF1C2226</color>
+    <color name="accent">#FF5EE6D4</color>
+    <color name="accent_dim">#335EE6D4</color>
+    <color name="text_primary">#FFF2F6F7</color>
+    <color name="text_secondary">#FF8E9BA2</color>
+    <color name="text_muted">#FF5B666C</color>
+    <color name="danger">#FFFF6B6B</color>
+    <color name="warning">#FFFFC857</color>
+    <color name="ic_launcher_bg">#FF000000</color>
+</resources>

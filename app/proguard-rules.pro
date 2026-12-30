@@ -1,0 +1,5 @@
+-optimizationpasses 5
+-allowaccessmodification
+-repackageclasses 't'
+-dontwarn android.annotation.**
+-keepattributes *Annotation*
